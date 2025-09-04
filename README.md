@@ -6,6 +6,8 @@
 발로란트 중국서버를 하다가 채팅을 못 알아먹겠어서 만들었습니다.  
 채팅 인식률은 그다지 좋지 않지만 그래도 쓸만은 합니다.
 
+### 현재 지원하는 언어는 영어, 한국어, 중국어(간체), 중국어(번체), 일본어 입니다.
+
 이 프로그램은 Java로 만들어졌으며, [JDK 21](https://www.oracle.com/java/technologies/javase/jdk21-archive-downloads.html)이 필요합니다.  
 또한 이 프로그램은 [Tesseract OCR](https://github.com/tesseract-ocr/tesseract)을 사용하여 문자를 인식하였습니다.
 
