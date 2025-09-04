@@ -19,7 +19,7 @@
 
 [여기](https://github.com/Zandura1212/ValorantChattingTranslator/releases)서 최신 버전의 .jar 파일을 설치합니다.
 
-[Google App Script]([Google App Script](https://script.google.com/)) 에서 새 프로젝트 버튼을 누른 후, 아래 코드를 입력합니다
+[Google App Script](https://script.google.com/) 에서 새 프로젝트 버튼을 누른 후, 아래 코드를 입력합니다
 ```
 function doGet(e) {
   
